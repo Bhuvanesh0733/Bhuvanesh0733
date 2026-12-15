@@ -82,10 +82,8 @@
 
 <p align="center">
 <img src="assets/h-stats.svg" width="100%" alt="h stats"/><br/>
-  <img src="https://github-stats-extended.vercel.app/api?username=Bhuvanesh0733&show_icons=true&count_private=true&bg_color=0A1633&border_color=1E3A8A&title_color=60A5FA&text_color=E6EEFF&icon_color=3B82F6&ring_color=3B82F6&border_radius=16" width="49%" alt="GitHub stats"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bhuvanesh0733&layout=donut&langs_count=6&bg_color=0A1633&border_color=1E3A8A&title_color=60A5FA&text_color=E6EEFF&icon_color=3B82F6&ring_color=3B82F6&border_radius=16" width="49%" alt="Top languages"/>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bhuvanesh0733&bg_color=0A1633&color=60A5FA&line=3B82F6&point=FFFFFF&area=true&area_color=2563EB&hide_border=true" width="98.5%" alt="Contribution graph"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Bhuvanesh0733&show_icons=true&count_private=true&bg_color=0A1633&border_color=1E3A8A&title_color=60A5FA&text_color=E6EEFF&icon_color=3B82F6&ring_color=3B82F6&border_radius=16" height="210" alt="GitHub stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bhuvanesh0733&layout=donut&langs_count=6&bg_color=0A1633&border_color=1E3A8A&title_color=60A5FA&text_color=E6EEFF&icon_color=3B82F6&ring_color=3B82F6&border_radius=16" height="210" alt="Top languages"/>
 </p>
 
 <p align="center">
